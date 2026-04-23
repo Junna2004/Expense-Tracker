@@ -1,0 +1,17 @@
+*{
+    font-family: "Roboto";
+}
+.main-container{
+    background-color: indigo;
+    height: 100%;
+
+}
+.nav-links{
+    list-style-type:none;
+   
+}
+.list{
+    text-decoration:none;
+     color:white;
+   
+}
